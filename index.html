@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>STUDENT FORM</h2>
+<div class="one">
+<form id="studentForm">
+
+    <table border="1">
+        <tr>
+            <th>Name</th> 
+            <td><input type="text" id="name" placeholder="Enter your Name" required></td>
+        </tr>
+        <tr>
+            <th>Age</th>
+            <td><input type="number" id="age" placeholder="Enter your Age" required></td>
+        </tr>
+        <tr>
+            <th>Gender</th>
+            <td><input type="radio" name="gender" value="Male" required>Male
+            <input type="radio" name="gender" value="Female" required>Female</td>
+        </tr>
+        <tr>
+            <th>Course</th>
+            <td>
+                <select id="course" required>
+                <option value="">Select</option>
+                <option value="HTML">HTML</option>
+                <option value="CSS">CSS</option>
+                <option value="JavaScript">JavaScript</option>
+            </select>
+        </td>
+        </tr>
+        <tr>
+            <th>Email</th>
+            <td><input type="email" id="email" placeholder="Enter your email" required></td>
+        </tr>
+       <tr>
+        <td colspan="2"><button type="submit" class="btn">Save</button></td>
+       </tr>
+    </table>
+    
+</form>
+</div>
+
+<table id="studentTable" border="1">
+    <thead>
+        <tr>
+            <th>NAME</th>
+            <th>AGE</th>
+            <th>COURSE</th>
+            <th>GENDER</th>
+            <th>EMAIL</th>
+            <th>ACTION</th>
+        </tr>
+    </thead>
+    <tbody>
+        <!-- Data will appear here-->
+    </tbody>
+</table>
+
+
+
+
+<script src="demo.js"></script>
+</body>
+</html>
